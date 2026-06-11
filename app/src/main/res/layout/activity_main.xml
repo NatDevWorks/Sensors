@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:background="#F5F7FA">
+
+    <TextView
+        android:id="@+id/titleText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Compass + Tilt Sensor App"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="24dp" />
+
+    <TextView
+        android:id="@+id/tiltText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tilt Sensor"
+        android:textSize="20sp"
+        android:background="#FFFFFF"
+        android:padding="18dp"
+        android:layout_marginBottom="18dp" />
+
+    <TextView
+        android:id="@+id/compassText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Compass Sensor"
+        android:textSize="20sp"
+        android:background="#FFFFFF"
+        android:padding="18dp"
+        android:layout_marginBottom="18dp" />
+
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sensor Status"
+        android:textSize="16sp"
+        android:background="#E8EEF7"
+        android:padding="16dp" />
+
+</LinearLayout>
